@@ -1,0 +1,210 @@
+:root{
+    --yasil: #a1c927;
+    --qirmizi:#fd634d;
+}
+
+
+header{
+    position: relative;
+    height: 100vh;
+    background: url("../photos/photobg.jpg") 55% 50% /cover;
+    text-align: center;
+   
+}
+nav{padding: 4.5vh 3vw;}
+menu{padding: 20px 0 0 0;}
+menu li a{
+font: .9em 'Avenir Next Rounded Std',sans-serif ;
+letter-spacing: 1px;
+text-transform: uppercase;
+color: var(--qirmizi);
+text-shadow: 1px 1px 10px red;
+}
+menu li{transition: .3s ease;}
+menu li:hover{transform: scale(1.1);}
+menu li a:hover{color: #a1c927; text-shadow: 1px 1px 10px var(--yasil);}
+#title{
+    position: absolute;
+    width: 100%;
+    bottom: 15vh;
+}
+h1:hover{
+    transform: scale(1.1);
+    color: #a1c927;
+    text-shadow: 1px 1px 3px;
+}
+h5:hover{
+    transform: scale(1.1);
+    color: #fd634d;
+     text-shadow: 1px 1px 3px;
+}
+h1, h5{
+    font-family: 'Myriad Pro';
+    text-transform: uppercase;
+    color: #fff;
+    cursor: pointer;
+    transition: .3s ease;
+}
+h1{font-size: 2em;}
+h3{font: 400 1.5em 'open sans' ,sans-serif;}
+
+h5{font-size: 1em; letter-spacing: 3px;}
+h1 span{ color: var(--yasil);}
+h2{ font: 2.3em 'Open Sans';text-transform: uppercase;}
+h3{font: 400 1.5em 'Open Sans', sans-serif;padding: 20px 0;}
+h5 span{color: var(--qirmizi);}
+h6{ font: .9em Montserrat;letter-spacing: 1px;text-transform: uppercase;}
+.bgyasil{background-color: var(--yasil);}
+.bgqirmizi{background-color: var(--qirmizi);}
+.bg-ag{background-color: #fff;}
+.txt-yasil{color: var(--yasil);}
+.txt-qirmizi{color: var(--qirmizi);}
+.txt-ag{color: #fff;}
+.con4{padding: 36px 0; font:.9em/1.5 'Proxima Nova'}
+
+.con4 i{font-size: 3em; transition: .3s ease;}
+.con4 i:hover{
+     color:  var(--qirmizi);
+    text-shadow: 1px 1px 7px;
+    transform: scale(1.1);
+}
+.acenter { text-align: center; }
+.aright { float: right; }
+.artpadding { padding: 60px; }
+.artpadding p { font: .9em/1.5 'Open Sans'; padding: 20px 0}
+.col25{padding: 18px 10px}
+.col25 a{
+    display: block;
+    margin-top:30px;
+    transition: .3s ease;
+}
+.row a{ transition: .3s ease; }
+.col25 a:hover{color:  var(--qirmizi);text-shadow: 1px 1px 7px;transform: scale(1.0);}
+.row a:hover{color:  var(--qirmizi);display: inline-block; text-shadow: 1px 1px 7px;transform: scale(1.1);}
+
+.vh50{height: 50vh;}
+.txt-center{text-align: center;}
+#fitnessfirst{ background: url(../photos/fitnessfirst.jpg) center/cover; position: relative; }
+.users{
+    position: absolute;
+    bottom: 5vh;
+    right: 10vh;
+    color: var(--qirmizi);
+    font: bold .8em 'Open Sans';}
+#yourbody { position: relative; background: url('../photos/yourbody.jpg') center/cover; }
+.users1{
+    position: absolute;
+    bottom: 5vh;
+    left: 10vh;
+    font:  .8em 'Open Sans';
+    color: #ffffff;
+}
+.users2{
+    display: flex;
+    justify-content: space-between ;
+    color: white;
+    text-shadow: 1px 1px 5px black;
+    padding: 60px 60px;
+    
+    
+}
+.alone{
+    background: url(../photos/aloneman.jpg) 55% 50% /cover;
+    height: 100vh;
+}
+footer{
+    background-color: #0c1119;
+    height:auto;
+    
+}
+.resurs{
+    color: white;
+    padding: 65px 20px;
+    
+}
+.resurs h2{
+font-size:.9em;
+line-height: 12px;
+color: #fff;
+font-weight: 400;
+font-family: "Open Sans";
+}
+.resurs h6{
+ font: .8em;
+color: #8297a7;
+font-weight: 400;
+font-family: "Open Sans";
+padding: 29px 0;
+}
+.sociallinks{
+   padding: 30px 0;
+    font-size: 2em;
+}
+
+.form {
+    clear: both;
+    text-align: center;
+    
+    
+}
+.form form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.form input{
+    height: 50px;
+    width: 50%;
+    margin: 10px 0;
+}
+ #email{
+    height: 50px;
+    width: 50% !important;
+}
+#join{
+    background-color: var(--yasil);
+    width: 50% !important;
+    color: white;
+    border: none;
+}
+.fa-user{font-size: 2em;}
+.fa-raspberry-pi{font-size: 2em;}
+.fa-lemon{font-size: 2em;}
+
+#yourbody { background: url('../photos/yourbody.jpg') center/cover; }
+#lifestyle { background: url('../photos/lfestyle.jpg') center/cover; }
+#summeroffun { background: url('../photos/summeroffun.jpg') center/cover;position: relative; }
+#grape { background: url('../photos/grape.jpg') center/cover; }
+#mango { background: url('../photos/mango.jpg') center/cover; }
+
+
+
+@media only screen and (min-width: 768px) {
+    .container{
+        max-width: 1180px;
+        margin: auto;
+    }
+    header{text-align: initial;}
+    menu{float: right;}
+    menu li{display: inline-block; padding: 0 2vw;}
+    #title{ width: initial;left: 6.25vw;}
+    h1 { font-size: 2.5em }
+    h5 { text-align: right;padding: 10px 20px;}
+    header{text-align: initial;}
+    .row::after{display: table; content:''; clear: both;}
+    .col25 { width: 25%; }
+    .col33 { width: 33.33%; }
+    .col66 { width: 66.66%; }
+    .fleft { float: left; }
+    .fright { float: right; }
+    .col25 a:hover{color:  var(--qirmizi);text-shadow: 1px 1px 7px;transform: scale(1.1);}
+    footer{background-color: #0c1119;height:60vh;}
+    .form form{display: initial;}
+    .form input{height: 50px;width: 200px;}
+    #email{width: 300px !important;}
+    #join{background-color: var(--yasil);width: 183px !important;color: white;}
+    .sociallinks i{transition: .3s ease;}
+    .sociallinks i:hover{transform: scale(1.1);color: var(--yasil);}
+
+}
